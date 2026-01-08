@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">GestorNotasRecompensas</string>
+    <string name="titulo_nota">Titulo Nota</string>
+    <string name="escribe_tu_nota">Escribe tu Nota</string>
+    <string name="guardar_y_evaluar">Guardar Y Evaluar</string>
+    <string name="reproducir_exito">Reproducir Exito</string>
+    <string name="cerrar_sesion">Cerrar Sesion</string>
 </resources>
